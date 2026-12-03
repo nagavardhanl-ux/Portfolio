@@ -53,6 +53,13 @@ export const productReels: VideoItem[] = [
     type: "reel",
     aspectRatio: "9/16",
   },
+  {
+    id: "6VLNXIBx7SI",
+    title: "Who approved the AI agent's action?",
+    role: "Product concept reel, AIQoD",
+    type: "reel",
+    aspectRatio: "9/16",
+  },
 ];
 
 export const podcastMarketingReels: VideoItem[] = [
