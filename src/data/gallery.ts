@@ -60,6 +60,20 @@ export const productReels: VideoItem[] = [
     type: "reel",
     aspectRatio: "9/16",
   },
+  {
+    id: "q-hJ2DOlbWk",
+    title: "How an AI agent builder asks before it builds",
+    role: "Product concept reel, AIQoD",
+    type: "reel",
+    aspectRatio: "9/16",
+  },
+  {
+    id: "aTUm5J7n3tk",
+    title: "Why replacing the system is the wrong first step",
+    role: "Product concept reel, AIQoD",
+    type: "reel",
+    aspectRatio: "9/16",
+  },
 ];
 
 export const podcastMarketingReels: VideoItem[] = [
